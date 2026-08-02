@@ -54,7 +54,7 @@ export default function DashboardLayout({ children }) {
 
   return (
     <div className="flex min-h-screen bg-[#0A0A0F]">
-      <aside className="w-56 bg-[#111118] border-r border-[#2E2E44] fixed inset-y-0 left-0 flex flex-col z-40 hidden md:flex">
+      <aside className="w-56 bg-[#111118] border-r border-[#2E2E44] fixed inset-y-0 left-0 flex-col z-40 hidden md:flex">
         <div className="p-4 border-b border-[#2E2E44]">
           <NavLink to="/" className="text-base font-bold bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">
             ⬡ SkillSphere
