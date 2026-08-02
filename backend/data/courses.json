@@ -1,0 +1,678 @@
+[
+  {
+    "title": "Git & GitHub for Absolute Beginners",
+    "subtitle": "Version control fundamentals every developer needs — 100% free",
+    "description": "A hands-on, beginner-friendly introduction to Git and GitHub. Learn to track changes, collaborate with branches, resolve merge conflicts, and contribute to real projects through issues and pull requests. No prior experience needed — just a computer and curiosity.",
+    "category": "DevOps",
+    "level": "Beginner",
+    "price": 0,
+    "discountPrice": null,
+    "language": "English",
+    "status": "published",
+    "isFeatured": true,
+    "enrolledCount": 15600,
+    "averageRating": 4.8,
+    "ratingsCount": 3120,
+    "duration": 74,
+    "requirements": [
+      "A computer with internet connection",
+      "No prior Git/coding experience needed"
+    ],
+    "learningOutcomes": [
+      "Understand core Git concepts: commits, branches, merges",
+      "Push and pull from GitHub repositories",
+      "Resolve merge conflicts confidently",
+      "Collaborate using issues and pull requests",
+      "Write clean commit messages and READMEs"
+    ],
+    "tags": [
+      "git",
+      "github",
+      "version-control",
+      "beginner",
+      "free"
+    ],
+    "lessons": [
+      {
+        "title": "Welcome & Course Roadmap",
+        "description": "What this course covers and how to get the most out of it.",
+        "videoUrl": "https://www.youtube.com/embed/W6NZfCO5SIk",
+        "durationMinutes": 6,
+        "order": 0,
+        "isFreePreview": true
+      },
+      {
+        "title": "Git & GitHub Basics",
+        "description": "Initialize a repo, stage, commit, push, and open your first pull request.",
+        "videoUrl": "https://www.youtube.com/embed/RGOj5yH7evk",
+        "durationMinutes": 18,
+        "order": 1,
+        "isFreePreview": true
+      },
+      {
+        "title": "Branching, Merging & Resolving Conflicts",
+        "description": "Feature branches, merges, rebases, and fixing merge conflicts confidently.",
+        "videoUrl": "https://www.youtube.com/embed/e2IbNHi4uCI",
+        "durationMinutes": 22,
+        "order": 2,
+        "isFreePreview": true
+      },
+      {
+        "title": "Writing a Great README & .gitignore",
+        "description": "Document your project properly and keep noise out of version control.",
+        "videoUrl": "https://www.youtube.com/embed/E0wgVuqYq30",
+        "durationMinutes": 12,
+        "order": 3,
+        "isFreePreview": true
+      },
+      {
+        "title": "Collaborating on GitHub: Issues & PR Reviews",
+        "description": "Open issues, review pull requests, and collaborate like a real dev team.",
+        "videoUrl": "https://www.youtube.com/embed/HkdAHXoRtos",
+        "durationMinutes": 16,
+        "order": 4,
+        "isFreePreview": true
+      }
+    ]
+  },
+  {
+    "title": "Complete React & Next.js Masterclass 2025",
+    "subtitle": "Build production apps with React 18, Next.js 14, TypeScript & Tailwind",
+    "description": "Master React from scratch to advanced level. Build 5 real-world projects. Covers hooks, context, Redux Toolkit, Next.js App Router, server components, TypeScript, Tailwind CSS, and full deployment to Vercel and AWS.",
+    "category": "Web Development",
+    "level": "All Levels",
+    "price": 999,
+    "discountPrice": 499,
+    "language": "English",
+    "status": "published",
+    "isFeatured": true,
+    "enrolledCount": 42000,
+    "averageRating": 4.9,
+    "ratingsCount": 8400,
+    "duration": 140,
+    "requirements": [
+      "Basic JavaScript knowledge",
+      "HTML & CSS basics",
+      "A computer with internet connection"
+    ],
+    "learningOutcomes": [
+      "Build full-stack apps with React & Next.js",
+      "Master all React Hooks",
+      "Implement JWT authentication",
+      "Deploy apps to Vercel & AWS",
+      "Write clean, maintainable TypeScript code"
+    ],
+    "tags": [
+      "react",
+      "nextjs",
+      "typescript",
+      "javascript",
+      "frontend"
+    ],
+    "lessons": [
+      {
+        "title": "Course Introduction & What You'll Build",
+        "description": "Overview of the complete course and the projects we will build together.",
+        "videoUrl": "https://www.youtube.com/embed/SqcY0GlETPk",
+        "durationMinutes": 8,
+        "order": 0,
+        "isFreePreview": true
+      },
+      {
+        "title": "Setting Up Development Environment",
+        "description": "Install Node.js, VS Code extensions, and create your first React app with Vite.",
+        "videoUrl": "https://www.youtube.com/embed/Ke90Tje7VS0",
+        "durationMinutes": 15,
+        "order": 1,
+        "isFreePreview": true
+      },
+      {
+        "title": "JSX Deep Dive",
+        "description": "Learn JSX syntax, expressions, conditional rendering, and lists.",
+        "videoUrl": "https://www.youtube.com/embed/bMknfKXIFA8",
+        "durationMinutes": 22,
+        "order": 2,
+        "isFreePreview": false
+      },
+      {
+        "title": "Components, Props & State",
+        "description": "Create reusable components and manage data flow with props and state.",
+        "videoUrl": "https://www.youtube.com/embed/w7ejDZ8SWv8",
+        "durationMinutes": 30,
+        "order": 3,
+        "isFreePreview": false
+      },
+      {
+        "title": "useState & useEffect Hooks",
+        "description": "Master the two most important React hooks with real examples.",
+        "videoUrl": "https://www.youtube.com/embed/O6P86uwfdR0",
+        "durationMinutes": 35,
+        "order": 4,
+        "isFreePreview": false
+      },
+      {
+        "title": "Building a Complete Todo App",
+        "description": "Apply everything learned to build a full CRUD todo application.",
+        "videoUrl": "https://www.youtube.com/embed/dpw9EHDh2bM",
+        "durationMinutes": 40,
+        "order": 5,
+        "isFreePreview": false
+      }
+    ]
+  },
+  {
+    "title": "Python for Data Science & Machine Learning",
+    "subtitle": "Complete bootcamp — NumPy, Pandas, Matplotlib, Scikit-Learn, TensorFlow",
+    "description": "Learn Python and apply it to Data Science and Machine Learning. Covers data analysis, visualization, ML algorithms, deep learning with TensorFlow, and deploying ML models to production APIs.",
+    "category": "Data Science",
+    "level": "Beginner",
+    "price": 799,
+    "discountPrice": 399,
+    "language": "English",
+    "status": "published",
+    "isFeatured": true,
+    "enrolledCount": 89000,
+    "averageRating": 4.8,
+    "ratingsCount": 15600,
+    "duration": 160,
+    "requirements": [
+      "No prior programming experience needed",
+      "Basic math knowledge is helpful",
+      "Python is free to install"
+    ],
+    "learningOutcomes": [
+      "Master Python from scratch",
+      "Analyse data with Pandas & NumPy",
+      "Create stunning visualizations",
+      "Build ML models with Scikit-Learn",
+      "Deploy models as REST APIs"
+    ],
+    "tags": [
+      "python",
+      "data-science",
+      "machine-learning",
+      "pandas",
+      "tensorflow"
+    ],
+    "lessons": [
+      {
+        "title": "Python Basics — Variables & Data Types",
+        "description": "Learn Python variables, strings, integers, floats, and booleans.",
+        "videoUrl": "https://www.youtube.com/embed/kqtD5dpn9C8",
+        "durationMinutes": 20,
+        "order": 0,
+        "isFreePreview": true
+      },
+      {
+        "title": "Lists, Tuples & Dictionaries",
+        "description": "Master Python's core data structures with real examples.",
+        "videoUrl": "https://www.youtube.com/embed/W8KRzm-HUcc",
+        "durationMinutes": 25,
+        "order": 1,
+        "isFreePreview": true
+      },
+      {
+        "title": "Functions & Modules",
+        "description": "Write reusable functions and organize code into modules.",
+        "videoUrl": "https://www.youtube.com/embed/9Os0o3wzS_I",
+        "durationMinutes": 30,
+        "order": 2,
+        "isFreePreview": false
+      },
+      {
+        "title": "NumPy Arrays & Operations",
+        "description": "Work with numerical data using NumPy — the foundation of data science.",
+        "videoUrl": "https://www.youtube.com/embed/QUT1VHiLmmI",
+        "durationMinutes": 40,
+        "order": 3,
+        "isFreePreview": false
+      },
+      {
+        "title": "Data Analysis with Pandas",
+        "description": "Load, clean, and analyse real datasets using Pandas DataFrames.",
+        "videoUrl": "https://www.youtube.com/embed/vmEHCJofslg",
+        "durationMinutes": 45,
+        "order": 4,
+        "isFreePreview": false
+      },
+      {
+        "title": "Data Visualization with Matplotlib",
+        "description": "Create bar charts, line graphs, scatter plots and more.",
+        "videoUrl": "https://www.youtube.com/embed/3Xc3CA655Y4",
+        "durationMinutes": 35,
+        "order": 5,
+        "isFreePreview": false
+      }
+    ]
+  },
+  {
+    "title": "AWS Solutions Architect — Associate 2025",
+    "subtitle": "Pass the AWS SAA-C03 exam and master cloud architecture",
+    "description": "Complete preparation for AWS Solutions Architect Associate certification. Covers EC2, S3, RDS, VPC, Lambda, CloudFront, Route53, IAM, and more. Includes 3 full practice exams with detailed explanations.",
+    "category": "Cloud Computing",
+    "level": "Intermediate",
+    "price": 1299,
+    "discountPrice": 649,
+    "language": "English",
+    "status": "published",
+    "isFeatured": true,
+    "enrolledCount": 56000,
+    "averageRating": 4.9,
+    "ratingsCount": 9800,
+    "duration": 120,
+    "requirements": [
+      "Basic IT knowledge",
+      "Understanding of networking basics",
+      "Free AWS account (no credit card for free tier)"
+    ],
+    "learningOutcomes": [
+      "Pass the AWS SAA-C03 exam",
+      "Design scalable, highly available architectures",
+      "Master core AWS services",
+      "Implement security best practices",
+      "Optimize costs in AWS"
+    ],
+    "tags": [
+      "aws",
+      "cloud",
+      "certification",
+      "devops",
+      "architecture"
+    ],
+    "lessons": [
+      {
+        "title": "AWS Cloud Overview & Global Infrastructure",
+        "description": "Understand AWS regions, availability zones, and edge locations.",
+        "videoUrl": "https://www.youtube.com/embed/ZmBn-GfQpOk",
+        "durationMinutes": 18,
+        "order": 0,
+        "isFreePreview": true
+      },
+      {
+        "title": "IAM — Identity & Access Management",
+        "description": "Users, groups, roles, and policies explained with hands-on labs.",
+        "videoUrl": "https://www.youtube.com/embed/SXSqhTn2DuE",
+        "durationMinutes": 30,
+        "order": 1,
+        "isFreePreview": true
+      },
+      {
+        "title": "EC2 — Elastic Compute Cloud",
+        "description": "Launch and manage virtual servers on AWS.",
+        "videoUrl": "https://www.youtube.com/embed/8TlukLu11Yo",
+        "durationMinutes": 40,
+        "order": 2,
+        "isFreePreview": false
+      },
+      {
+        "title": "S3 — Simple Storage Service",
+        "description": "Object storage, versioning, lifecycle rules, and static website hosting.",
+        "videoUrl": "https://www.youtube.com/embed/tfU0JEZjcsg",
+        "durationMinutes": 35,
+        "order": 3,
+        "isFreePreview": false
+      },
+      {
+        "title": "VPC — Virtual Private Cloud",
+        "description": "Subnets, route tables, internet gateways, and security groups.",
+        "videoUrl": "https://www.youtube.com/embed/g2JOHLHh4rI",
+        "durationMinutes": 45,
+        "order": 4,
+        "isFreePreview": false
+      }
+    ]
+  },
+  {
+    "title": "UI/UX Design Masterclass — Figma Complete",
+    "subtitle": "Design stunning interfaces from scratch. No experience needed.",
+    "description": "Learn UI/UX design using Figma. Covers design principles, wireframing, prototyping, design systems, user research, and building a portfolio with 3 real projects.",
+    "category": "Design",
+    "level": "Beginner",
+    "price": 649,
+    "discountPrice": 299,
+    "language": "English",
+    "status": "published",
+    "isFeatured": false,
+    "enrolledCount": 31000,
+    "averageRating": 4.7,
+    "ratingsCount": 5200,
+    "duration": 110,
+    "requirements": [
+      "No design experience needed",
+      "Figma is free to use",
+      "A computer with internet"
+    ],
+    "learningOutcomes": [
+      "Design professional UIs from scratch",
+      "Create interactive prototypes",
+      "Build a complete design system",
+      "Master UX research",
+      "Build a portfolio with real projects"
+    ],
+    "tags": [
+      "figma",
+      "ui",
+      "ux",
+      "design",
+      "prototype"
+    ],
+    "lessons": [
+      {
+        "title": "Introduction to UI/UX Design",
+        "description": "What is UI/UX, why it matters, and career paths in design.",
+        "videoUrl": "https://www.youtube.com/embed/c9Wg6Cb_YlU",
+        "durationMinutes": 15,
+        "order": 0,
+        "isFreePreview": true
+      },
+      {
+        "title": "Figma Interface & Tools",
+        "description": "Navigate Figma, use frames, shapes, and basic tools.",
+        "videoUrl": "https://www.youtube.com/embed/FTFaQWZBqQ8",
+        "durationMinutes": 25,
+        "order": 1,
+        "isFreePreview": true
+      },
+      {
+        "title": "Color Theory & Typography",
+        "description": "Choose colors and fonts that create beautiful, accessible designs.",
+        "videoUrl": "https://www.youtube.com/embed/GyVMoejbGFg",
+        "durationMinutes": 30,
+        "order": 2,
+        "isFreePreview": false
+      },
+      {
+        "title": "Wireframing a Mobile App",
+        "description": "Create low-fidelity wireframes for a real mobile application.",
+        "videoUrl": "https://www.youtube.com/embed/qpH7-KFWZRI",
+        "durationMinutes": 40,
+        "order": 3,
+        "isFreePreview": false
+      }
+    ]
+  },
+  {
+    "title": "Machine Learning A-Z with Python",
+    "subtitle": "Hands-on Machine Learning — from beginner to production",
+    "description": "Learn Machine Learning step by step. Covers supervised and unsupervised learning, neural networks, NLP, computer vision, and deploying ML models as REST APIs.",
+    "category": "AI & Machine Learning",
+    "level": "Intermediate",
+    "price": 1099,
+    "discountPrice": 549,
+    "language": "English",
+    "status": "published",
+    "isFeatured": true,
+    "enrolledCount": 74000,
+    "averageRating": 4.8,
+    "ratingsCount": 12300,
+    "duration": 180,
+    "requirements": [
+      "Basic Python knowledge",
+      "High school level math",
+      "Curiosity about AI"
+    ],
+    "learningOutcomes": [
+      "Master 40+ ML algorithms",
+      "Build and train neural networks",
+      "Work on real-world datasets",
+      "Implement NLP and Computer Vision",
+      "Deploy ML models as APIs"
+    ],
+    "tags": [
+      "machine-learning",
+      "python",
+      "deep-learning",
+      "ai",
+      "neural-networks"
+    ],
+    "lessons": [
+      {
+        "title": "What is Machine Learning?",
+        "description": "Types of ML, real-world applications, and the ML workflow.",
+        "videoUrl": "https://www.youtube.com/embed/ukzFI9rgwfU",
+        "durationMinutes": 20,
+        "order": 0,
+        "isFreePreview": true
+      },
+      {
+        "title": "Linear Regression from Scratch",
+        "description": "Build your first ML model — predicting house prices.",
+        "videoUrl": "https://www.youtube.com/embed/nk2CQITm_eo",
+        "durationMinutes": 35,
+        "order": 1,
+        "isFreePreview": true
+      },
+      {
+        "title": "Classification with Logistic Regression",
+        "description": "Classify spam emails and medical diagnoses.",
+        "videoUrl": "https://www.youtube.com/embed/yIYKR4sgzI8",
+        "durationMinutes": 30,
+        "order": 2,
+        "isFreePreview": false
+      },
+      {
+        "title": "Decision Trees & Random Forests",
+        "description": "Powerful ensemble methods for classification and regression.",
+        "videoUrl": "https://www.youtube.com/embed/RmajweUFKvM",
+        "durationMinutes": 40,
+        "order": 3,
+        "isFreePreview": false
+      },
+      {
+        "title": "Neural Networks with TensorFlow",
+        "description": "Build deep learning models from scratch with TensorFlow.",
+        "videoUrl": "https://www.youtube.com/embed/tpCFfeUEGs8",
+        "durationMinutes": 50,
+        "order": 4,
+        "isFreePreview": false
+      }
+    ]
+  },
+  {
+    "title": "Flutter & Dart — Complete Mobile Development",
+    "subtitle": "Build iOS and Android apps with a single codebase",
+    "description": "Learn Flutter from scratch and build beautiful cross-platform mobile apps. Covers Dart, widgets, state management with Bloc & Provider, Firebase integration, and publishing to app stores.",
+    "category": "Mobile Development",
+    "level": "Beginner",
+    "price": 699,
+    "discountPrice": 349,
+    "language": "English",
+    "status": "published",
+    "isFeatured": false,
+    "enrolledCount": 35000,
+    "averageRating": 4.7,
+    "ratingsCount": 5800,
+    "duration": 130,
+    "requirements": [
+      "No mobile development experience needed",
+      "Basic programming knowledge helpful",
+      "Mac or Windows computer"
+    ],
+    "learningOutcomes": [
+      "Build cross-platform iOS & Android apps",
+      "Master Dart programming language",
+      "State management with Bloc",
+      "Firebase integration",
+      "Publish to App Store and Play Store"
+    ],
+    "tags": [
+      "flutter",
+      "dart",
+      "mobile",
+      "ios",
+      "android"
+    ],
+    "lessons": [
+      {
+        "title": "Flutter Introduction & Installation",
+        "description": "What is Flutter, why use it, and how to set up your development environment.",
+        "videoUrl": "https://www.youtube.com/embed/1ukSR1GRtMU",
+        "durationMinutes": 20,
+        "order": 0,
+        "isFreePreview": true
+      },
+      {
+        "title": "Dart Programming Basics",
+        "description": "Variables, functions, classes, and async programming in Dart.",
+        "videoUrl": "https://www.youtube.com/embed/5xlVP04905w",
+        "durationMinutes": 30,
+        "order": 1,
+        "isFreePreview": true
+      },
+      {
+        "title": "Flutter Widgets Deep Dive",
+        "description": "Stateless and Stateful widgets, layout, and common UI components.",
+        "videoUrl": "https://www.youtube.com/embed/x0uinJvhNxI",
+        "durationMinutes": 40,
+        "order": 2,
+        "isFreePreview": false
+      },
+      {
+        "title": "Building a Complete Flutter App",
+        "description": "Build a real-world expense tracker app from start to finish.",
+        "videoUrl": "https://www.youtube.com/embed/CzRQ9mnmh44",
+        "durationMinutes": 60,
+        "order": 3,
+        "isFreePreview": false
+      }
+    ]
+  },
+  {
+    "title": "Full Stack Node.js & Express — Backend Development",
+    "subtitle": "Build REST APIs, work with MongoDB, and deploy to cloud",
+    "description": "Master backend development with Node.js. Build production-ready REST APIs, work with MongoDB, implement JWT authentication, handle file uploads with Cloudinary, and deploy to AWS.",
+    "category": "Web Development",
+    "level": "Intermediate",
+    "price": 899,
+    "discountPrice": 449,
+    "language": "English",
+    "status": "published",
+    "isFeatured": false,
+    "enrolledCount": 28000,
+    "averageRating": 4.7,
+    "ratingsCount": 4100,
+    "duration": 115,
+    "requirements": [
+      "Basic JavaScript knowledge",
+      "Understanding of HTML",
+      "Terminal basics"
+    ],
+    "learningOutcomes": [
+      "Build REST APIs with Express.js",
+      "Work with MongoDB and Mongoose",
+      "Implement JWT authentication",
+      "Handle file uploads",
+      "Deploy to AWS"
+    ],
+    "tags": [
+      "nodejs",
+      "express",
+      "mongodb",
+      "backend",
+      "api"
+    ],
+    "lessons": [
+      {
+        "title": "Node.js & Express Introduction",
+        "description": "What is Node.js, event loop, and building your first Express server.",
+        "videoUrl": "https://www.youtube.com/embed/fBNz5xF-Kx4",
+        "durationMinutes": 25,
+        "order": 0,
+        "isFreePreview": true
+      },
+      {
+        "title": "REST API Design Principles",
+        "description": "HTTP methods, status codes, and RESTful API best practices.",
+        "videoUrl": "https://www.youtube.com/embed/SLwpqD8n3d0",
+        "durationMinutes": 20,
+        "order": 1,
+        "isFreePreview": true
+      },
+      {
+        "title": "MongoDB & Mongoose",
+        "description": "Connect to MongoDB, create schemas, and perform CRUD operations.",
+        "videoUrl": "https://www.youtube.com/embed/-56x56UppqQ",
+        "durationMinutes": 40,
+        "order": 2,
+        "isFreePreview": false
+      },
+      {
+        "title": "JWT Authentication",
+        "description": "Implement secure login with JSON Web Tokens.",
+        "videoUrl": "https://www.youtube.com/embed/7Q17ubqLfaM",
+        "durationMinutes": 35,
+        "order": 3,
+        "isFreePreview": false
+      }
+    ]
+  },
+  {
+    "title": "Ethical Hacking & Cybersecurity Bootcamp",
+    "subtitle": "Learn penetration testing and become a certified ethical hacker",
+    "description": "Complete cybersecurity course covering ethical hacking, penetration testing, network security, web application security, and preparing for CEH and CompTIA Security+ certifications.",
+    "category": "Cybersecurity",
+    "level": "Advanced",
+    "price": 1199,
+    "discountPrice": 599,
+    "language": "English",
+    "status": "published",
+    "isFeatured": false,
+    "enrolledCount": 22000,
+    "averageRating": 4.6,
+    "ratingsCount": 3400,
+    "duration": 145,
+    "requirements": [
+      "Basic networking knowledge",
+      "Linux command line basics",
+      "Passion for security"
+    ],
+    "learningOutcomes": [
+      "Perform professional penetration testing",
+      "Identify and exploit vulnerabilities",
+      "Master network scanning",
+      "Prepare for CEH certification",
+      "Build a cybersecurity portfolio"
+    ],
+    "tags": [
+      "cybersecurity",
+      "ethical-hacking",
+      "penetration-testing",
+      "ceh",
+      "security"
+    ],
+    "lessons": [
+      {
+        "title": "Introduction to Ethical Hacking",
+        "description": "Types of hackers, legal aspects, and the penetration testing lifecycle.",
+        "videoUrl": "https://www.youtube.com/embed/3Kq1MIfTWCE",
+        "durationMinutes": 20,
+        "order": 0,
+        "isFreePreview": true
+      },
+      {
+        "title": "Linux for Hackers",
+        "description": "Essential Linux commands every ethical hacker needs to know.",
+        "videoUrl": "https://www.youtube.com/embed/lZAoFs75_cs",
+        "durationMinutes": 35,
+        "order": 1,
+        "isFreePreview": true
+      },
+      {
+        "title": "Network Scanning with Nmap",
+        "description": "Discover hosts, open ports, and services on a network.",
+        "videoUrl": "https://www.youtube.com/embed/4t4kBkMsDbQ",
+        "durationMinutes": 30,
+        "order": 2,
+        "isFreePreview": false
+      },
+      {
+        "title": "Web Application Vulnerabilities",
+        "description": "SQL injection, XSS, CSRF, and OWASP Top 10.",
+        "videoUrl": "https://www.youtube.com/embed/it5Nu7Pbw0Y",
+        "durationMinutes": 45,
+        "order": 3,
+        "isFreePreview": false
+      }
+    ]
+  }
+]

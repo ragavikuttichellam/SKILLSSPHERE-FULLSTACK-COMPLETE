@@ -1,0 +1,34 @@
+[
+  {
+    "firstName": "Alex",
+    "lastName": "Kim",
+    "email": "instructor@skillsphere.com",
+    "password": "$2a$12$.ESKHhmmKCNb3hCaM.6JuevXqANQ5TU4CHK5h28a8pzDCzhCG4u2O",
+    "role": "instructor",
+    "isEmailVerified": true,
+    "headline": "Senior Full Stack Developer · 10+ years experience",
+    "bio": "I have taught 100,000+ students worldwide. Expert in React, Node.js, AWS, and System Design. Previously worked at Google and Razorpay.",
+    "plan": "premium",
+    "instructorProfile": {
+      "isApproved": true
+    }
+  },
+  {
+    "firstName": "Ragavi",
+    "lastName": "Student",
+    "email": "student@skillsphere.com",
+    "password": "$2a$12$.ESKHhmmKCNb3hCaM.6JuevXqANQ5TU4CHK5h28a8pzDCzhCG4u2O",
+    "role": "student",
+    "isEmailVerified": true,
+    "plan": "pro"
+  },
+  {
+    "firstName": "Admin",
+    "lastName": "User",
+    "email": "admin@skillsphere.com",
+    "password": "$2a$12$.ESKHhmmKCNb3hCaM.6JuevXqANQ5TU4CHK5h28a8pzDCzhCG4u2O",
+    "role": "admin",
+    "isEmailVerified": true,
+    "plan": "premium"
+  }
+]
