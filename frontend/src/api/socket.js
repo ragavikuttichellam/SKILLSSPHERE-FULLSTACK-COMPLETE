@@ -31,7 +31,7 @@ export async function connectSocket() {
   await ensureAccessToken();
 
   if (!socket) {
-    socket = io('/', {
+    socket = io(import.meta.env.VITE_API_URL ? import.meta.env.VITE_API_URL.replace(/\/api\/v1\/?$/, '') : '/', {
       path: '/socket.io',
       withCredentials: true,
       // A function (not a static object) so socket.io re-reads it on every

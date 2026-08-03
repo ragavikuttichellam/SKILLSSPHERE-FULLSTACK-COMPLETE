@@ -1,7 +1,11 @@
 import axios from 'axios';
 
 const api = axios.create({
-  baseURL: '/api/v1',
+  // In dev, relative '/api/v1' works via the Vite proxy (same origin).
+  // In production, frontend (Vercel) and backend (Render/Railway) are on
+  // different domains, so VITE_API_URL must point at the full backend URL,
+  // e.g. https://skillsphere-api.onrender.com/api/v1
+  baseURL: import.meta.env.VITE_API_URL || '/api/v1',
   withCredentials: true, // sends httpOnly accessToken/refreshToken cookies
 });
 

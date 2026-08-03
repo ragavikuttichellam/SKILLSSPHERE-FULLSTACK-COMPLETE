@@ -19,17 +19,23 @@ const logger = require('../utils/logger');
 const { env } = require('../config/env');
 
 // ── Cookie helpers ──────────────────────────────────────────────────────────
+// Cross-domain deploys (frontend on Vercel, backend on Render/Railway) need
+// SameSite=None so the browser still sends these cookies on cross-site XHR
+// requests. SameSite=None requires Secure, which is only true in production
+// (env.cookieSecure) — locally (http://localhost) we stay on 'lax'.
+const crossSiteCookie = env.cookieSecure ? 'none' : 'lax';
+
 const accessCookieOptions = {
   httpOnly: true,
   secure: env.cookieSecure,
-  sameSite: 'lax',
+  sameSite: crossSiteCookie,
   maxAge: expiryToMs(env.jwt.accessExpiry),
 };
 
 const refreshCookieOptions = {
   httpOnly: true,
   secure: env.cookieSecure,
-  sameSite: 'lax',
+  sameSite: crossSiteCookie,
   maxAge: expiryToMs(env.jwt.refreshExpiry),
   path: '/api/v1/auth', // refresh cookie is only ever sent to auth routes
 };
@@ -207,8 +213,8 @@ const logout = asyncHandler(async (req, res) => {
       { revokedAt: new Date() }
     );
   }
-  res.clearCookie('accessToken', { httpOnly: true, secure: env.cookieSecure, sameSite: 'lax' });
-  res.clearCookie('refreshToken', { httpOnly: true, secure: env.cookieSecure, sameSite: 'lax', path: '/api/v1/auth' });
+  res.clearCookie('accessToken', { httpOnly: true, secure: env.cookieSecure, sameSite: crossSiteCookie });
+  res.clearCookie('refreshToken', { httpOnly: true, secure: env.cookieSecure, sameSite: crossSiteCookie, path: '/api/v1/auth' });
   res.status(200).json(new ApiResponse(200, null, 'Logged out successfully.'));
 });
 
@@ -219,8 +225,8 @@ const logoutAll = asyncHandler(async (req, res) => {
     { user: req.user._id, revokedAt: null },
     { revokedAt: new Date() }
   );
-  res.clearCookie('accessToken', { httpOnly: true, secure: env.cookieSecure, sameSite: 'lax' });
-  res.clearCookie('refreshToken', { httpOnly: true, secure: env.cookieSecure, sameSite: 'lax', path: '/api/v1/auth' });
+  res.clearCookie('accessToken', { httpOnly: true, secure: env.cookieSecure, sameSite: crossSiteCookie });
+  res.clearCookie('refreshToken', { httpOnly: true, secure: env.cookieSecure, sameSite: crossSiteCookie, path: '/api/v1/auth' });
   res.status(200).json(new ApiResponse(200, null, 'Logged out of all devices.'));
 });
 
@@ -436,8 +442,8 @@ const deleteMeHandler = async (req, res) => {
 
   await RefreshToken.updateMany({ user: user._id, revokedAt: null }, { revokedAt: new Date() });
 
-  res.clearCookie('accessToken', { httpOnly: true, secure: env.cookieSecure, sameSite: 'lax' });
-  res.clearCookie('refreshToken', { httpOnly: true, secure: env.cookieSecure, sameSite: 'lax', path: '/api/v1/auth' });
+  res.clearCookie('accessToken', { httpOnly: true, secure: env.cookieSecure, sameSite: crossSiteCookie });
+  res.clearCookie('refreshToken', { httpOnly: true, secure: env.cookieSecure, sameSite: crossSiteCookie, path: '/api/v1/auth' });
 
   res.status(200).json(new ApiResponse(200, null, 'Your account has been deleted.'));
 };
