@@ -1,3 +1,4 @@
+
 /**
  * Centralized environment configuration.
  * Import `env` anywhere instead of touching `process.env` directly —
@@ -50,8 +51,10 @@ function assertEnv() {
     assertUrl(process.env.CLIENT_URL, 'CLIENT_URL');
     assertSecret('JWT_ACCESS_SECRET', process.env.JWT_ACCESS_SECRET);
     assertSecret('JWT_REFRESH_SECRET', process.env.JWT_REFRESH_SECRET);
-    assertSecret('SMTP_USER', process.env.SMTP_USER);
-    assertSecret('SMTP_PASS', process.env.SMTP_PASS);
+    // NOTE: SMTP_USER/PASS are just an email + app password, not
+    // high-entropy secrets — the 32-char "secret strength" rule doesn't
+    // apply here (e.g. a Gmail App Password is 16 chars). They're already
+    // guaranteed non-empty by the `required`/`requiredInProd` check above.
   }
 }
 
